@@ -96,8 +96,13 @@ window.I18N = {
     "skills.team": "Team supervision",
     "skills.teach": "Teaching & mentoring",
     "contact.title": "Have a project in mind? Let's build it.",
-    "contact.sub": "Tell me what you need, a website, an app or a system, and I'll reply with a clear plan.",
-    "contact.email": "Email me"
+    "contact.sub": "Tell me what you need, a website, an app or a system. You can message me on WhatsApp, call me, or download my CV.",
+    "contact.email": "Email me",
+    "cv.download": "Download CV",
+    "contact.call": "Call me",
+    "about.now": "This year I teach at Bahdinan Institute, where I also lead the CDC.",
+    "exp.e0.t": "Teacher & CDC director · Bahdinan Institute",
+    "exp.e0.d": "Teaching at Bahdinan Institute and leading its CDC this year."
   },
 
   ku: {
@@ -191,8 +196,13 @@ window.I18N = {
     "skills.team": "سەرپەرشتیا تیمێ",
     "skills.teach": "وانەگۆتن و ڕێنمایی",
     "contact.title": "پرۆژەیەک د هزرا تە دا هەیە؟ وەرە پێکڤە دروست بکەین.",
-    "contact.sub": "بێژە من تە چ دڤێت، ویبسایت، ئەپ یان سیستەم، و ئەز دێ ب پلانەکا ڕوون بەرسڤا تە دەم.",
-    "contact.email": "ئیمەیلەکێ بۆ من بهنێرە"
+    "contact.sub": "بێژە من تە چ دڤێت، ویبسایت، ئەپ یان سیستەم. تو دشێی ل سەر واتسئاپێ نامەیەکێ بۆ من بهنێری، تەلەفۆنێ بۆ من بکەی یان CV یا من داگری.",
+    "contact.email": "ئیمەیلەکێ بۆ من بهنێرە",
+    "cv.download": "CV یا من داگرە",
+    "contact.call": "تەلەفۆنێ بۆ من بکە",
+    "about.now": "ئەڤ سالە ئەز ل پەیمانگەها بهدینان مامۆستامە و ل وێرێ CDC ژی برێڤە دبەم.",
+    "exp.e0.t": "مامۆستا و برێڤەبرنا CDC · پەیمانگەها بهدینان",
+    "exp.e0.d": "ئەڤ سالە ئەز ل پەیمانگەها بهدینان وانان دبێژم و CDC یا وێرێ برێڤە دبەم."
   },
 
   ar: {
@@ -286,7 +296,12 @@ window.I18N = {
     "skills.team": "الإشراف على الفرق",
     "skills.teach": "التدريس والإرشاد",
     "contact.title": "لديك مشروع في بالك؟ لنبنِه معاً.",
-    "contact.sub": "أخبرني بما تحتاجه، موقعاً أو تطبيقاً أو نظاماً، وسأرد عليك بخطة واضحة.",
-    "contact.email": "راسلني بالبريد"
+    "contact.sub": "أخبرني بما تحتاجه، موقعاً أو تطبيقاً أو نظاماً. يمكنك مراسلتي على واتساب أو الاتصال بي أو تحميل سيرتي الذاتية.",
+    "contact.email": "راسلني بالبريد",
+    "cv.download": "تحميل السيرة الذاتية",
+    "contact.call": "اتصل بي",
+    "about.now": "هذا العام أُدرّس في معهد بهدينان، وأدير فيه مركز CDC أيضاً.",
+    "exp.e0.t": "التدريس وإدارة CDC · معهد بهدينان",
+    "exp.e0.d": "التدريس في معهد بهدينان وإدارة مركز CDC فيه هذا العام."
   }
 };
