@@ -326,3 +326,8 @@ html[dir="rtl"] .p-links a::after { --origin: right; }
   .hero-cta .btn { padding: 13px 18px; font-size: 15px; }
   .contact-links .btn { flex: 1 1 100%; justify-content: center; }
 }
+
+/* Stats: four tiles */
+.hero-inner > .stats { max-width: 780px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.stats li { min-width: 0; }
+@media (max-width: 880px) { .hero-inner > .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
